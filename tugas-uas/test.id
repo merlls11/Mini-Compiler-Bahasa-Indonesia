@@ -1,0 +1,13 @@
+# Program uji coba Compiler Bahasa Indonesia
+
+variabel x = 10
+variabel y = 20
+cetak "Halo dari Compiler Indonesia!"
+jika x > y:
+    cetak "x lebih besar"
+lainnya:
+    cetak "y lebih besar"
+variabel hitung = 0
+ketika hitung < 3:
+    cetak hitung
+    variabel hitung = hitung + 1

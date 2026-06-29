@@ -1,0 +1,10 @@
+variabel lulus = benar
+variabel remedial = salah
+jika lulus == benar:
+    cetak "Selamat, kamu lulus!"
+lainnya:
+    cetak "Kamu tidak lulus."
+jika remedial == salah:
+    cetak "Tidak perlu remedial."
+lainnya:
+    cetak "Silakan ikut remedial."
